@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T21:04:25+00:00",
+ "updated": "2026-12-04T10:43:43+00:00",
  "base": "USD",
  "rates": {
   "USD": {
    "rate": 1,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "source": {
     "es": "Referencia",
     "en": "Reference"
@@ -27,16 +27,16 @@
    }
   },
   "CLP": {
-   "rate": 1028.759,
-   "date": "2026-12-03",
+   "rate": 1026.1,
+   "date": "2026-12-04",
    "source": {
-    "es": "ExchangeRate-API (respaldo)",
-    "en": "ExchangeRate-API (fallback)"
+    "es": "Banco Central de Chile, dólar observado",
+    "en": "Central Bank of Chile, observed dollar rate"
    }
   },
   "MXN": {
-   "rate": 19.5751,
-   "date": "2026-12-02",
+   "rate": 19.6827,
+   "date": "2026-12-03",
    "source": {
     "es": "Banco de Canadá, cruce USD/CAD y MXN/CAD",
     "en": "Bank of Canada, USD/CAD and MXN/CAD cross rate"
