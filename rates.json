@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-11T10:59:20+00:00",
+ "updated": "2026-12-12T11:17:58+00:00",
  "base": "USD",
  "rates": {
   "USD": {
    "rate": 1,
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "source": {
     "es": "Referencia",
     "en": "Reference"
    }
   },
   "ARS": {
-   "rate": 1628.0,
-   "date": "2026-12-10",
+   "rate": 1629.0,
+   "date": "2026-12-11",
    "source": {
     "es": "BCRA, tipo de cambio mayorista (Com. A 3500)",
     "en": "Central Bank of Argentina, wholesale rate (Com. A 3500)"
    }
   },
   "UYU": {
-   "rate": 41.54,
-   "date": "2026-12-10",
+   "rate": 41.513,
+   "date": "2026-12-11",
    "source": {
     "es": "Banco Central del Uruguay, dólar billete",
     "en": "Central Bank of Uruguay, US dollar rate"
@@ -35,16 +35,16 @@
    }
   },
   "MXN": {
-   "rate": 19.9059,
-   "date": "2026-12-10",
+   "rate": 19.8879,
+   "date": "2026-12-11",
    "source": {
     "es": "Banco de Canadá, cruce USD/CAD y MXN/CAD",
     "en": "Bank of Canada, USD/CAD and MXN/CAD cross rate"
    }
   },
   "EUR": {
-   "rate": 0.9212,
-   "date": "2026-12-10",
+   "rate": 0.9242,
+   "date": "2026-12-11",
    "source": {
     "es": "Banco Central Europeo, tipo de referencia",
     "en": "European Central Bank, reference rate"
