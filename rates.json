@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T01:30:43+00:00",
+ "updated": "2026-12-26T01:27:24+00:00",
  "base": "USD",
  "rates": {
   "USD": {
    "rate": 1,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": {
     "es": "Referencia",
     "en": "Reference"
@@ -12,7 +12,7 @@
   },
   "ARS": {
    "rate": 1629.9277,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "source": {
     "es": "ExchangeRate-API (respaldo)",
     "en": "ExchangeRate-API (fallback)"
